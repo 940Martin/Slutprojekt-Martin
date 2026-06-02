@@ -1,33 +1,50 @@
 /* MY FONT-SIZES: 12 23...  */
+
+html {
+  /* font-size på html-element = 62.5% resulterar i att
+  1 rem = 10px }*/
+  font-size: 62.5%;
+}
+
+body {
+  font-family: "Fjalla One", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
 .topnav {
   background-color: #333;
   display: flex;
+  gap: 3.2rem;
+  justify-content: space-around;
+  align-items: center;
+
 }
 
 
 .topnav a {
   color: #ffffff;
   text-align: center;
-  padding: 10px 20px;
+  width: 15rem;
+  padding: 2rem 2rem;
   text-decoration: none;
-  font-size: 17px;
+  font-size: 1.7rem;
+  font-weight: 700;
 }
 
 
-.topnav a:hover {
+.topnav a:hover {       /*Håller du muspekaren över en sida i navigationsbaren, ändras färgen till vit*/
   background-color: #ddd;
   color: black;
 }
 
 
-.topnav a.active {
+.topnav a.active {      /*Den sida som du är inne på kommer vissas i blått på navigationsbaren*/
   background-color: #0d15e6;
   color: white;
 }
 
-body {
-  font-family:Arial, Helvetica, sans-serif;
-}
+
 
 .sidenav {
   height: 100%;
@@ -39,41 +56,116 @@ body {
   background-color: #3a3a3b;
   overflow-x: hidden;
   transition: 1s;
-  padding-top: 60px;
+  padding-top: 6.0rem;
 }
 
 .sidenav a {
-  padding: 8px 8px 8px 32px;
+  padding: 0.8rem 0.8rem 0.8rem 3.2rem;
   text-decoration: none;
-  font-size: 25px;
+  font-size: 7.5rem;
   color: #828181;
   display: block;
-  transition: 0.7s;
+  transition: 0.7s; /*När du håller muspekaren över en serie, ändras färgen i en viss fart*/
 }
 
 .sidenav a:hover {
-  color: #f1f1f1;
+  color: #f1f1f1; /*När du håller muspekaren över en serie, ändras färgen från grå till vit*/
 }
 
 .sidenav .closebtn {
   position: absolute;
   top: 0;
-  right: 25px;
-  font-size: 36px;
-  margin-left: 50px;
+  right: 2.5rem;
+  font-size: 3.6rem;
+  margin-left: 5.0rem;
 }
 
-@media screen and (max-height: 450px) {
-  .sidenav {padding-top: 15px;}
-  .sidenav a {font-size: 18px;}
+@media screen and (max-height: 45rem) {
+  .sidenav {padding-top: 1.5rem;}
+  .sidenav a {font-size: 1.8rem;}
 }
 
 h1 {
-  font-size: 60px;
+  font-size: 6rem;
+  text-align: center;
+  font-family: "Fjalla One", sans-serif;
+}
+
+
+
+#hero-container {
+  display: flex;
+  justify-content: center;
+}
+
+#hero-image {
+  width: 98vw;
+  height: auto;
+}
+
+.car-info {
+  font-size: 1.8rem;
+  max-width: 90rem;
+  margin: 0 auto;
+  padding: 0 2rem;
+
+}
+.car-info img {
+  width: 100%;
+  height:auto;
+}
+
+.container {
   text-align: center;
 }
 
-img {
+
+/*---------
+MEDIA QUERIES
+----------*/
+
+/* @media (max-width: 600px) {
+
+  .car-info {
+    font-size: 1rem;
+  }
+} */
+
+.container {
+  width: 80vw;
+  margin:auto; 
+}
 
 
+.news  {
+  display: flex;
+  box-sizing: border-box;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+
+.container div {
+  background-color: #f1f1f1;
+  color:#000;
+  width: 10rem;
+  text-align: center;
+  padding: 10px;
+  margin: 100px;
+  font-size: 30px;
+  flex-grow: 0;
+  flex-shrink: 0;
+  border: 2px solid black;
+}
+
+
+.news div {
+  width: 27.9rem;
+  height:45rem;
+}
+
+          /*Här har jag satt en specifik textstorlek för Om Oss sidan*/
+.about { 
+
+  font-size: 2rem;
 }
